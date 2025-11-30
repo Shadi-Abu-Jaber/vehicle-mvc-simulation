@@ -27,12 +27,3 @@ The assignment was to build a small **vehicle simulation** (trucks, choppers, st
   - `Controller` – parses commands and coordinates between model and view.
   - `main.cpp` – sets things up and hands control to the controller.
 
-### How to build & run
-From this directory:
-
-```bash
-g++ -std=c++17 -Wall -Wextra -pedantic src/*.cpp -o vehicle_sim
-./vehicle_sim IO-Tests/input
-```
-
-You can point the executable at the provided files under `IO-Tests/` or your own command input to experiment with different scenarios.
