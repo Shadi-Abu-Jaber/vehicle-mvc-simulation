@@ -1,0 +1,38 @@
+create Sylvester Chopper (14.00, 14.00)
+create Nadakhan Chopper (24.00, 24.00)
+create Cooper State_trooper Frankfurt
+show
+Sylvester course 180 100
+Nadakhan course 270 100
+Cooper destination Hamburg
+go
+show
+status
+exit
+
+------------------------------------------------------------------------------------------------------------------------
+
+create Sylvester Chopper (14.00, 14.00)
+create Nadakhan Chopper (24.00, 24.00)
+create Cooper State_trooper Frankfurt
+show
+pan -20 -10
+show
+zoom 1
+show
+zoom 5
+show
+pan -20 -20
+show
+size 15
+show
+size 1
+size 40
+zoom -20
+default
+show
+size x4
+zoom x15.3
+exit
+
+------------------------------------------------------------------------------------------------------------------------
